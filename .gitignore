@@ -1,0 +1,8 @@
+*.class
+*.log
+/build/
+/dist/
+/out/
+.idea/
+.vscode/
+*.iml
